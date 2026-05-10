@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+Crawl-Delay: 20
+
+Sitemap: https://www.iaam.se/sitemap.xml
